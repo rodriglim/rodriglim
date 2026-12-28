@@ -1,6 +1,6 @@
 ## Hi, I'm Rodrigo Lima 👋
 🎓 Economics Student at UEFS<br>
-💼 Commercial Intern - Grupo São Roque<br>
+💼 Grupo São Roque<br>
 📊 Data Analytics • 📈 Economics • 💻 Software Development 
 
 ## 🌱 Currently Learning
